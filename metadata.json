@@ -1,0 +1,6 @@
+{
+  "name": "MindSphere",
+  "description": "An AI-powered Mental Health & Wellness Platform: Track, understand, predict, and improve wellbeing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
